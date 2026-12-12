@@ -2961,5 +2961,49 @@
         "percentile": null
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "compositeScore": 13,
+    "sixSignal": null,
+    "goldPriceUsd": null,
+    "goldPriceDate": null,
+    "indicators": {
+      "real-yield-10y": {
+        "value": 2.8,
+        "date": "2026-12-10",
+        "percentile": 98
+      },
+      "dollar-index-broad": {
+        "value": 124.5892,
+        "date": "2026-12-04",
+        "percentile": 87
+      },
+      "breakeven-inflation-10y": {
+        "value": 2.09,
+        "date": "2026-12-11",
+        "percentile": 1
+      },
+      "gold-speculative-positioning": {
+        "value": 160260,
+        "date": "2026-12-08T00:00:00.000",
+        "percentile": 26
+      },
+      "geopolitical-risk-index": {
+        "value": 119.03588104248047,
+        "date": "2026-11-01",
+        "percentile": 25
+      },
+      "nominal-yield-10y": {
+        "value": 4.93,
+        "date": "2026-12-10",
+        "percentile": 96
+      },
+      "gold-price-usd": {
+        "value": null,
+        "date": null,
+        "percentile": null
+      }
+    }
   }
 ]
